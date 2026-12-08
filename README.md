@@ -1,5 +1,7 @@
 # RentScope BLR
 
+**Live Demo:** https://rent-scope1.vercel.app/ · **API Docs:** https://rentscope-blr-api.onrender.com/docs
+
 A public, explainable neighborhood and rental decision website for anyone looking to rent in Bengaluru. Built so a first-time visitor with zero data background can find trustworthy neighborhood options, understand daily walkability/commutes, and compare 2–3 areas side by side in under 30 seconds.
 
 > **Data Honesty & Transparency Notice:** All rent figures represent **listed asking rents from public listings** (excluding monthly maintenance and security deposits), never closed lease contracts or synthetic rows. Commutes represent **baseline non-peak driving durations** via OSRM / OpenRouteService. Areas with fewer than `15` listings display a **Limited data** badge and never outrank high-confidence neighborhoods.

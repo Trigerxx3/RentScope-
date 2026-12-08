@@ -1,4 +1,4 @@
-# BLR Rent Finder
+# RentScope BLR
 
 A public, explainable neighborhood and rental decision website for anyone looking to rent in Bengaluru. Built so a first-time visitor with zero data background can find trustworthy neighborhood options, understand daily walkability/commutes, and compare 2–3 areas side by side in under 30 seconds.
 
@@ -9,7 +9,7 @@ A public, explainable neighborhood and rental decision website for anyone lookin
 ## Screenshots
 
 ### Home & Quick Search (`/`)
-![BLR Rent Finder Home Search](docs/screenshots/home.png)
+![RentScope BLR Home Search](docs/screenshots/home.png)
 
 ### Ranked Results, Priority Sliders & Interactive Map (`/results`)
 ![Ranked Results with Filters, Priority Sliders, and Map](docs/screenshots/results.png)

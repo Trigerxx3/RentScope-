@@ -1,6 +1,6 @@
 # Deployment & Data Refresh Guide
 
-This guide covers deploying **BLR Rent Finder** on free or low-cost cloud infrastructure, as well as keeping rental, OpenStreetMap, and commute data fresh.
+This guide covers deploying **RentScope BLR** on free or low-cost cloud infrastructure, as well as keeping rental, OpenStreetMap, and commute data fresh.
 
 ---
 
@@ -33,7 +33,7 @@ Because the data pipeline populates PostgreSQL ahead of time and the FastAPI + N
    - `DATABASE_URL`: Cloud PostgreSQL connection string (`postgresql+psycopg://...`)
    - `DEFAULT_DATASET_SLUG`: `magicbricks_2024`
    - `ORS_API_KEY`: Optional free OpenRouteService API key (for custom map pin routing; falls back to OSRM if omitted)
-   - `CORS_ORIGINS`: Your Vercel frontend URL (e.g., `https://blr-rent-finder.vercel.app`)
+   - `CORS_ORIGINS`: Your Vercel frontend URL (e.g., `https://rentscope-blr.vercel.app`)
 3. Set the healthcheck path to `/api/v1/health`.
 
 #### C. Next.js Frontend (Vercel)

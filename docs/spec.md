@@ -1,4 +1,4 @@
-# BLR Rent Finder — Product Specification & Implementation Plan (M1)
+# RentScope BLR — Product Specification & Implementation Plan (M1)
 
 **Status:** Approved (M1 Signed Off — Option 1B: Dual-Cohort with `magicbricks_2024` as Default)  
 **Last Updated:** 2026-12-02  
@@ -11,7 +11,7 @@
 People relocating to Bengaluru (especially software engineers and students) face overwhelming neighborhood sprawl, severe traffic bottlenecks, and noisy listing portals optimized for brokers rather than relocation decisions. Asking *"Where should I live if my office is in Bellandur and my 2 BHK budget is ₹25k–₹40k?"* requires cross-referencing asking rents, square footage, realistic commute times, metro connectivity, and neighborhood walkability/amenities.
 
 ### 1.2 Solution
-**BLR Rent Finder** is an explainable, data-driven decision tool that ranks Bengaluru localities by **Value Score** — balancing **rent per sq ft**, **commute time to workplace**, **nearby amenities (1.5 km radius)**, and **operational Namma Metro access**. Every score is decomposable, sample-size confidence is surfaced upfront, and priority weights are user-adjustable in real time.
+**RentScope BLR** is an explainable, data-driven decision tool that ranks Bengaluru localities by **Value Score** — balancing **rent per sq ft**, **commute time to workplace**, **nearby amenities (1.5 km radius)**, and **operational Namma Metro access**. Every score is decomposable, sample-size confidence is surfaced upfront, and priority weights are user-adjustable in real time.
 
 ### 1.3 Target Users & Core Use Cases
 - **Relocating Software Engineers:** Commuting 3–5 days/week to major tech corridors (Whitefield, Manyata Tech Park, Electronic City, ORR/Bellandur, Koramangala, or a custom office pin) who want maximum living space and convenience per rupee without a 90-minute commute.
@@ -68,7 +68,7 @@ Between Q2 2021 (`saisaathvik`, COVID dip) and Oct 2024 (`pranayjagtap06`, post-
 ## 3. Repository & Folder Structure
 
 ```text
-blr-rent-finder/
+rentscope-blr/
 ├── docker-compose.yml              # PostgreSQL 16 + PostGIS 3.4, FastAPI backend, Next.js frontend
 ├── .env.example                    # Committed template (DB URL, ORS_API_KEY, NEXT_PUBLIC_API_URL, etc.)
 ├── .gitignore

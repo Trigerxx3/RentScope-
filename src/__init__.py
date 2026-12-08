@@ -1,1 +1,1 @@
-"""BLR Rent Finder backend and data pipeline package."""
+"""RentScope BLR backend and data pipeline package."""

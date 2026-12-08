@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "blr-rent-finder"
+name = "rentscope-blr"
 version = "0.1.0"
 description = "Explainable Bangalore locality ranking by rent value, commute, amenities, and metro access."
 readme = "README.md"

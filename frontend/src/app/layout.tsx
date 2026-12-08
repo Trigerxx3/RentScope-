@@ -15,8 +15,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "BLR Rent Finder — Honest Bangalore Rent & Locality Guide",
-    template: "%s | BLR Rent Finder",
+    default: "RentScope BLR — Honest Bangalore Rent & Locality Guide",
+    template: "%s | RentScope BLR",
   },
   description:
     "Find where to rent in Bengaluru based on asking rent per sq ft, commute time to your workplace, OpenStreetMap amenities, and operational Namma Metro access.",
@@ -62,7 +62,7 @@ export default function RootLayout({
               <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-4 sm:flex-row sm:items-center sm:px-6">
                 <div className="space-y-1">
                   <p>
-                    <strong>BLR Rent Finder</strong> — Open datasets (MagicBricks Apache 2.0 &amp; Makaan CC0), OpenStreetMap (ODbL), and OSRM/OpenRouteService.
+                    <strong>RentScope BLR</strong> — Open datasets (MagicBricks Apache 2.0 &amp; Makaan CC0), OpenStreetMap (ODbL), and OSRM/OpenRouteService.
                   </p>
                   <p className="text-xs text-slate-600 dark:text-slate-300">
                     Privacy: No accounts required, zero personal data collected, no third-party ad trackers.

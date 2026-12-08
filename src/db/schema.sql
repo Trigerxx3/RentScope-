@@ -1,5 +1,5 @@
 -- =============================================================================
--- BLR Rent Finder — Idempotent PostgreSQL Spatial Schema
+-- RentScope BLR — Idempotent PostgreSQL Spatial Schema
 -- Uses built-in `cube` + `earthdistance` GIST geodesic indexing (universally
 -- bundled in native PostgreSQL and Docker images) and enables `postgis` when
 -- installed (e.g., postgis/postgis:16-3.4-alpine container).

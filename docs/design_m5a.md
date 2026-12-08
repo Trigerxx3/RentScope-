@@ -82,7 +82,7 @@ We deliberately **avoid relying on red vs. green alone** for Value Scores, confi
 ### 4.1 Home Page (`/`) — *"Answer in < 30 seconds"*
 ```text
 +-----------------------------------------------------------------------+
-| [BLR Rent Finder]   Explore Map   Compare(0)   Methodology   [☀/🌙]   |
+| [RentScope BLR]     Explore Map   Compare(0)   Methodology   [☀/🌙]   |
 +-----------------------------------------------------------------------+
 |  Moving to Bangalore? Find neighborhoods worth your rent.             |
 |  Compare asking rents per sq ft, commute times, metro & amenities.    |

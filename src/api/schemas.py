@@ -1,4 +1,4 @@
-"""Pydantic v2 response schemas for the BLR Rent Finder REST API."""
+"""Pydantic v2 response schemas for the RentScope BLR REST API."""
 
 from datetime import date
 from typing import Any

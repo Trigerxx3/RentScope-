@@ -17,10 +17,10 @@ from src.config import get_settings
 
 
 def create_app() -> FastAPI:
-    """Create and configure the BLR Rent Finder FastAPI application."""
+    """Create and configure the RentScope BLR FastAPI application."""
     settings = get_settings()
     app = FastAPI(
-        title="BLR Rent Finder API",
+        title="RentScope BLR API",
         version="0.1.0",
         description=(
             "Explainable Bengaluru locality rental value ranking API — combining asking rent per sq ft, "

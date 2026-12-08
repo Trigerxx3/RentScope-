@@ -42,7 +42,7 @@ async function fetchJson<T>(path: string, init?: RequestInit): Promise<T> {
     });
   } catch {
     throw new ApiClientError(
-      "Could not reach the BLR Rent Finder backend API on port 8000. Ensure FastAPI is running.",
+      "Could not reach the RentScope BLR backend API on port 8000. Ensure FastAPI is running.",
       "NETWORK_ERROR",
       0
     );

@@ -1,1 +1,1 @@
-"""Test suite for BLR Rent Finder."""
+"""Test suite for RentScope BLR."""

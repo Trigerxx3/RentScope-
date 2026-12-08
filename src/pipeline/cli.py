@@ -1,4 +1,4 @@
-"""Command-line entrypoint for the idempotent BLR Rent Finder data pipeline (M2 + M3)."""
+"""Command-line entrypoint for the idempotent RentScope BLR data pipeline (M2 + M3)."""
 
 import argparse
 import json
@@ -233,7 +233,7 @@ def print_db_inspection(
 def main(argv: list[str] | None = None) -> int:
     configure_logging()
     parser = argparse.ArgumentParser(
-        description="BLR Rent Finder — Idempotent Data & Spatial Enrichment Pipeline CLI"
+        description="RentScope BLR — Idempotent Data & Spatial Enrichment Pipeline CLI"
     )
     parser.add_argument(
         "--datasets",

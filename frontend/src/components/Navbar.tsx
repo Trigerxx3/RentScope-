@@ -17,7 +17,7 @@ export function Navbar() {
             </div>
             <div>
               <span className="font-semibold text-slate-900 tracking-tight text-base">
-                BLR Rent Finder
+                RentScope BLR
               </span>
               <span className="hidden sm:inline-block ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
                 Bengaluru Relocation Guide

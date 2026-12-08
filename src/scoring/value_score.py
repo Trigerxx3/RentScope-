@@ -1,5 +1,5 @@
 """
-Value Score & Plain-Language Explanation Engine for BLR Rent Finder.
+Value Score & Plain-Language Explanation Engine for RentScope BLR.
 
 Formula Summary (documented in docs/spec.md Section 7 & /methodology):
 ----------------------------------------------------------------------

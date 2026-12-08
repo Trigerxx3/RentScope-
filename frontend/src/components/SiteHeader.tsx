@@ -59,11 +59,11 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-2.5 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5 group shrink-0">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 text-white font-bold text-sm tracking-tight shadow-sm group-hover:bg-blue-700 transition-colors">
-            BLR
+            RS
           </div>
           <div className="hidden xs:block sm:block">
             <span className="font-bold text-slate-900 tracking-tight text-base dark:text-white">
-              BLR Rent Finder
+              RentScope BLR
             </span>
           </div>
         </Link>

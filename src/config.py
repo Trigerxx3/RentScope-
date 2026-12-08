@@ -34,7 +34,7 @@ class Settings(BaseSettings):
     osrm_base_url: str = Field(default="https://router.project-osrm.org")
     overpass_url: str = Field(default="https://overpass-api.de/api/interpreter")
     osm_user_agent: str = Field(
-        default="BLR-Rent-Finder/1.0 (open-source relocation tool)"
+        default="RentScope-BLR/1.0 (open-source relocation tool)"
     )
 
     # Default Value Score weights

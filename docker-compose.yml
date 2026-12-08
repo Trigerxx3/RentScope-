@@ -1,0 +1,81 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: blr_rent_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-blr_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-blr_password}
+      POSTGRES_DB: ${POSTGRES_DB:-blr_rent_finder}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata_vol:/var/lib/postgresql/data
+      - ./src/db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-blr_user} -d $${POSTGRES_DB:-blr_rent_finder}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # One-shot data ingestion & spatial enrichment runner:
+  #   docker compose --profile pipeline run --rm pipeline
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    profiles: ["pipeline"]
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-blr_user}:${POSTGRES_PASSWORD:-blr_password}@db:5432/${POSTGRES_DB:-blr_rent_finder}
+    volumes:
+      - ./data/raw:/app/data/raw
+      - ./data/cache:/app/data/cache
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "src.pipeline.cli"]
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: blr_rent_api
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-blr_user}:${POSTGRES_PASSWORD:-blr_password}@db:5432/${POSTGRES_DB:-blr_rent_finder}
+    volumes:
+      - ./data/cache:/app/data/cache
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/api/v1/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8000/api/v1}
+    container_name: blr_rent_frontend
+    restart: unless-stopped
+    environment:
+      INTERNAL_API_URL: http://api:8000/api/v1
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  pgdata_vol:

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "whitefield",
+    "name": "Whitefield (ITPL / EPIP Zone)",
+    "short_name": "Whitefield",
+    "corridor_description": "East IT Corridor — ITPL, EPIP Zone, Hoodi & Kadugodi",
+    "lat": 12.9850,
+    "lng": 77.7369
+  },
+  {
+    "slug": "manyata-tech-park",
+    "name": "Manyata Tech Park (Nagawara)",
+    "short_name": "Manyata Tech Park",
+    "corridor_description": "North Outer Ring Road — Nagawara, Hebbal & Thanisandra",
+    "lat": 13.0458,
+    "lng": 77.6205
+  },
+  {
+    "slug": "electronic-city",
+    "name": "Electronic City (Phase 1 Hub)",
+    "short_name": "Electronic City",
+    "corridor_description": "South Hosur Road Corridor — Phase 1 & Phase 2 Campus Hub",
+    "lat": 12.8452,
+    "lng": 77.6602
+  },
+  {
+    "slug": "orr-bellandur",
+    "name": "Outer Ring Road / Bellandur (Ecospace–Embassy TechVillage)",
+    "short_name": "ORR / Bellandur",
+    "corridor_description": "South-East ORR Corridor — Bellandur, Kadubeesanahalli & Marathahalli",
+    "lat": 12.9279,
+    "lng": 77.6784
+  },
+  {
+    "slug": "koramangala",
+    "name": "Koramangala (Startup Hub)",
+    "short_name": "Koramangala",
+    "corridor_description": "Inner South-East Startup Hub — 4th, 5th & 7th Block",
+    "lat": 12.9352,
+    "lng": 77.6245
+  }
+]
